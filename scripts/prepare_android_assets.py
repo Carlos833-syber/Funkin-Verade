@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (pasta no repositorio, caminho dentro do APK) - igual aos <assets> do Project.xml.
 # assets/embed vai embutido no binario e assets/videos fica fora no Android.
+# assets/fonts fica de fora: Assets.getBytes falha com "Invalid Cast" em fontes.
 SOURCES = [
-    ("assets/fonts", "assets/fonts"),
     ("assets/shared", "assets/shared"),
     ("assets/songs", "assets/songs"),
     ("assets/week_assets", "assets"),
